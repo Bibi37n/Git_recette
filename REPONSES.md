@@ -16,3 +16,5 @@ echo "Mes Recettes" >> index.html
 
 ##??Fichier non suivi : Git ne le connaît pas encore
 
+mkdir css && touch css/style.css
+
